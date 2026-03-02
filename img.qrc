@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/">
+        <file>img/delete.png</file>
+        <file>img/elcomtodoicon.png</file>
+        <file>img/Gemini_Generated_Image_60v38160v38160v3.png</file>
+        <file>img/loading-gif.gif</file>
+        <file>img/all.png</file>
+        <file>img/istockphoto-1452908640-612x612.jpg</file>
+        <file>img/wi-fi.png</file>
+        <file>img/wifi.svg</file>
+        <file>img/images-removebg-preview.png</file>
+        <file>img/white-wireless-no-internet-connection-signal-icon-transparent-png-701751695036998vlfl9lhfuq-removebg-preview.png</file>
+    </qresource>
+</RCC>
